@@ -378,7 +378,7 @@ function displayFinalReport(report) {
     // Question breakdown
     const breakdown = document.getElementById('questionBreakdown');
     breakdown.innerHTML = '';
-    report.question_details.forEach((detail, index) => {
+    report.question_scores.forEach((detail, index) => {
         const div = document.createElement('div');
         div.className = 'bg-gray-50 p-4 rounded-md';
         div.innerHTML = `
